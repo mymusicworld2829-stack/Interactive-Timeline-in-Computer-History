@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Milestones in Computer History</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-logos-left">
+            <img src="logo.jpg" alt="Main Logo" class="logo" />
+        </div>
+
+        <div class="header-text">
+            <h1>Milestones in Computer History</h1>
+            <h3>A journey through the innovations that shaped the digital world.</h3>
+            <p>By: Maikee Ardeza, Mc Reign Joy R. Lumayot, and Princess Venus F. Quesada</p>
+            <p>BSCpE 4C</p>
+        </div>
+
+        <div class="header-logos-right">
+            <img src="plsplogo.png" alt="PLSP Logo" class="logo small-logo" />
+            <img src="coelogo.png" alt="COE Logo" class="logo small-logo" />
+        </div>
+    </header>
+
+    <section class="controls">
+        <input type="text" id="search" placeholder="Search milestones...">
+        <button id="clear-search" style="display: none;">X</button>
+        <select id="sort">
+            <option value="asc">Sort by Year: Ascending</option>
+            <option value="desc">Sort by Year: Descending</option>
+        </select>
+    </section>
+
+    <main id="timeline" class="timeline"></main>
+
+    <footer>
+        <p>Thank you for visiting!</p>
+        <p>CPE413 - Computer Architecture and Organization </p>
+        <p>© 2025 Computer History</p>
+    </footer>
+
+    <div id="modal-overlay" class="modal-overlay">
+        <div id="modal-content" class="modal-content">
+            <button class="close-button">&times;</button>
+            <h2 id="modal-title" class="modal-title"></h2>
+            <p id="modal-meta" class="modal-meta"></p>
+            <img id="modal-image" class="modal-image" alt="">
+            <div id="modal-desc" class="modal-text"></div>
+            <div id="modal-impact" class="modal-text"></div>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
